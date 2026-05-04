@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience - Portofolio</title>
+  <link rel="stylesheet" href="experience.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>Selamat Datang di Profil Saya</h1>
+            <nav>
+                <ul>
+                    <li><a href="port.html" class="box">Home</a></li>
+                     <li><a href="about.html" class="box">About</a></li>
+                    <li><a href="portfolio.html" class="box">Portfolio</a></li>
+                    <li><a href="experience.html" class="box">Exprience</a></li>
+                    <li><a href="education.html" class="box">Education</a></li>
+                    <li><a href="achievements.html" class="box">Achievements</a></li>
+                    <li><a href="contact.html" class="box">Contact</a></li>
+                
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+
+
+
+  <section>
+    <h2>Pengalaman Saya</h2>
+    <div class="timeline">
+
+      <div class="timeline-item left fade-in">
+        <div class="content">
+          <h3>Field Officer</h3>
+          <h4>PT. Unggul Indah Cahaya Tbk.(maret 2022)</h4>
+          <p>Field work practice in the Production department of Unit # 2 PT Factory. Unggul Indah Cahaya Tbk - Merak, which operates in the basic chemical industry and is located on Jl. Raya Peacock Km. 117.5 Kel. Gerem Kec. Gerogol, Merak-Banten.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right fade-in">
+        <div class="content">
+          <h3>Student Intern</h3>
+          <h4>SDG Academy Indonesia </h4>
+          <p>I have been working on this class and I am very proud of this program.</p>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </section>
+
+  <script>
+    // Efek Fade-In Saat Scroll
+    const fadeElements = document.querySelectorAll(".fade-in");
+    const onScroll = () => {
+      fadeElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add("visible");
+        }
+      });
+    };
+    window.addEventListener("scroll", onScroll);
+    onScroll();
+  </script>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Profil Pribadi. Hak cipta dilindungi.</p>
+        <div class="social-links">
+            <a href="www.linkedin.com/in/lolawla"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            <a href="https://www.instagram.com/_lolaaw?igsh=MWFweTMzdGd4ZTZlYg=="><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>
