@@ -1,284 +1,232 @@
-/* Import font untuk tampilan menarik */
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
-
-:root {
-    --primary-color: #007bff; /* Biru utama */
-    --accent-color: #ffd700; /* Kuning untuk aksen */
-    --background-color: #f4f4f4; /* Abu-abu muda */
-}
+@import "theme.css";
 
 body {
-    font-family: 'Roboto', sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: var(--background-color);
-    color: #333;
-    overflow-x: hidden; /* Mencegah scroll horizontal */
-}
-
-/* Animasi fade-in keseluruhan */
-body {
-    animation: fadeIn 1s ease-in;
+  background-color: var(--white);
+  animation: fadeIn 0.8s ease-in;
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
-/* Animasi slide-in untuk section */
 section {
-    opacity: 0;
-    transform: translateY(20px);
-    animation: slideIn 0.8s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideIn 0.8s ease-out forwards;
 }
 
 @keyframes slideIn {
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Header */
-header {
-    background: linear-gradient(135deg, var(--primary-color), #6c5ce7); /* Gradient biru ke ungu */
-    color: white;
-    padding: 40px 20px;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2); /* Shadow untuk efek 3D */
-}
-
-.header-content h1 {
-    margin: 0;
-    font-size: 3em; /* Ukuran lebih besar */
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* Efek shadow teks */
-    transition: transform 0.4s ease, color 0.4s ease;
-}
-
-/* .header-content h1:hover {
-    transform: scale(1.1) rotate(-5deg); /* Zoom dan sedikit putar 
-    color: var(--accent-color);
-} */
-
-header nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 15px 0;
-    display: flex;
-    justify-content: center;
-}
-
-header nav ul li {
-    margin: 0 15px;
-}
-
-header nav ul li a {
-    color: white;
-    text-decoration: none;
-    font-size: 1.1em;
-    transition: all 0.3s ease;
-    position: relative; /* Untuk efek glow */
-}
-
-header nav ul li a:hover {
-    color: var(--accent-color);
-    text-shadow: 0 0 10px var(--accent-color); /* Efek glow */
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* About Section */
 #about {
-    padding: 60px 20px;
-    background: linear-gradient(180deg, white, #e6f7ff); /* Gradient putih ke biru muda */
-    text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, var(--white), var(--sage-tint));
+  text-align: center;
 }
 
 #about h2 {
-    color: var(--primary-color);
-    font-size: 2.5em;
-    text-decoration: underline;
+  color: var(--sage-dark);
+  font-size: 2.2em;
+  margin-bottom: 14px;
+}
+
+#about p {
+  max-width: 820px;
+  margin: 12px auto;
+  color: var(--text-muted);
 }
 
 .profile-image {
-    border-radius: 50%;
-    width: 250px; /* Ukuran lebih besar */
-    height: 250px;
-    object-fit: cover;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* Shadow lebih menarik */
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  border-radius: 50%;
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  object-position: center top;
+  border: 5px solid var(--sage-medium);
+  padding: 4px;
+  background: var(--white);
+  box-shadow: 0 10px 25px rgba(67, 94, 71, 0.18);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .profile-image:hover {
-    transform: rotate(10deg) scale(1.2);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.25); /* Shadow lebih gelap saat hover */
+  transform: scale(1.05);
+  box-shadow: 0 16px 35px rgba(67, 94, 71, 0.25);
 }
 
 /* Portfolio Section */
 #portfolio {
-    padding: 60px 20px;
-    background-color: #f0f8ff; /* Biru sangat muda */
+  padding: 60px 20px;
+  background-color: var(--sage-tint);
 }
 
 #portfolio h2 {
-    text-align: center;
-    color: var(--primary-color);
-    font-size: 2.5em;
-    animation: pulse 2s infinite ease-in-out; /* Animasi pulse untuk judul */
+  text-align: center;
+  color: var(--sage-dark);
+  font-size: 2.3em;
+  margin-bottom: 10px;
 }
 
-@keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.05); }
-    100% { transform: scale(1); }
+.section-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  max-width: 650px;
+  margin: 0 auto 30px;
 }
 
 .portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-    padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
 }
 
 .portfolio-item {
-    background: white;
-    padding: 20px;
-    border-radius: 15px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
-    transition: all 0.4s ease; /* Transisi lebih halus */
-    overflow: hidden; /* Untuk efek flip jika diperlukan */
+  background: var(--white);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--sage-light);
+  box-shadow: 0 8px 24px rgba(67, 94, 71, 0.08);
+  transition: all 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .portfolio-item:hover {
-    transform: translateY(-15px) scale(1.05); /* Naik dan zoom */
-    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(67, 94, 71, 0.16);
 }
 
 .portfolio-item img {
-    width: 100%;
-    border-radius: 10px;
-    transition: transform 0.4s ease;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--sage-light);
+  transition: transform 0.35s ease;
 }
 
 .portfolio-item:hover img {
-    transform: scale(1.1); /* Zoom gambar saat hover */
+  transform: scale(1.03);
 }
 
-.portfolio-item button {
-    background: linear-gradient(45deg, var(--primary-color), #6c5ce7);
-    color: white;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.portfolio-item h3 {
+  color: var(--sage-dark);
+  margin: 14px 0 8px;
+  font-size: 1.15em;
 }
 
-.portfolio-item button:hover {
-    background: linear-gradient(45deg, #0056b3, #4b0082);
-    box-shadow: 0 0 15px var(--primary-color); /* Efek glow */
+.portfolio-item p {
+  color: var(--text-muted);
+  font-size: 0.92em;
+  margin-bottom: 16px;
+  flex-grow: 1;
 }
 
-/* Contact Section */
+.project-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.project-actions a {
+  text-decoration: none;
+}
+
+.portfolio-item button,
+.btn-sage {
+  background: linear-gradient(135deg, var(--sage-dark), var(--sage-primary));
+  color: var(--white);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.92em;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.portfolio-item button:hover,
+.btn-sage:hover {
+  background: linear-gradient(135deg, var(--sage-primary), var(--sage-medium));
+  box-shadow: 0 6px 15px rgba(67, 94, 71, 0.25);
+}
+
+.btn-outline {
+  background: var(--white) !important;
+  color: var(--sage-dark) !important;
+  border: 1.5px solid var(--sage-primary) !important;
+}
+
+.btn-outline:hover {
+  background: var(--sage-tint) !important;
+}
+
+/* Contact & Skills */
 #contact {
-    padding: 60px 20px;
-    background: linear-gradient(180deg, #e6f7ff, white);
-    text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, var(--sage-tint), var(--white));
+  text-align: center;
 }
 
 #contact h2 {
-    color: var(--primary-color);
-    font-size: 2.5em;
+  color: var(--sage-dark);
+  font-size: 2.2em;
 }
 
 #contact form {
-    max-width: 600px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
 }
 
 #contact label {
-    margin-top: 15px;
-    text-align: left;
-    color: var(--primary-color);
-    font-weight: bold;
+  margin-top: 15px;
+  text-align: left;
+  color: var(--sage-dark);
+  font-weight: 600;
 }
 
-#contact input, #contact textarea {
-    padding: 15px;
-    margin-bottom: 20px;
-    border: 2px solid #ddd;
-    border-radius: 10px;
-    transition: all 0.3s ease;
-    font-size: 1em;
+#contact input,
+#contact textarea {
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1.5px solid var(--sage-light);
+  border-radius: 10px;
+  font-size: 1em;
 }
 
-#contact input:focus, #contact textarea:focus {
-    border-color: var(--primary-color);
-    box-shadow: 0 0 10px rgba(0,123,255,0.2); /* Efek glow fokus */
-    transform: scale(1.02); /* Sedikit zoom */
+#contact input:focus,
+#contact textarea:focus {
+  outline: none;
+  border-color: var(--sage-primary);
+  box-shadow: 0 0 8px rgba(94, 126, 99, 0.2);
 }
 
 #contact button {
-    background: linear-gradient(45deg, var(--primary-color), #6c5ce7);
-    color: white;
-    border: none;
-    padding: 15px;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: all 0.3s ease;
+  background: linear-gradient(135deg, var(--sage-dark), var(--sage-primary));
+  color: var(--white);
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
 }
 
-#contact button:hover {
-    background: linear-gradient(45deg, #0056b3, #4b0082);
-    box-shadow: 0 0 20px var(--primary-color);
-}
-
-/* Footer */
-footer {
-    background: linear-gradient(135deg, var(--primary-color), #6c5ce7);
-    color: white;
-    text-align: center;
-    padding: 30px;
-    margin-top: 50px;
-}
-
-footer .social-links a {
-    color: white;
-    margin: 0 15px;
-    text-decoration: none;
-    font-size: 1.2em;
-    transition: all 0.3s ease;
-}
-
-footer .social-links a:hover {
-    color: var(--accent-color);
-    transform: scale(1.2);
-    text-shadow: 0 0 10px var(--accent-color);
-}
-
-/* Responsif */
-@media (max-width: 768px) {
-    header nav ul {
-        flex-direction: column;
-    }
-
-    .portfolio-grid {
-        grid-template-columns: 1fr;
-    }
-
-    section h2 {
-        font-size: 2em;
-    }
-}
-
-
-/* ========== Skills Section ========== */
 .skills-container {
-     background: linear-gradient(180deg, white, #e6f7ff); /* Gradient putih ke biru muda */
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 20px;
@@ -286,35 +234,34 @@ footer .social-links a:hover {
 }
 
 .skill {
-    background: linear-gradient(180deg, white, #e6f7ff); /* Gradient putih ke biru muda */
-  background: white;
-  border-radius: 10px;
+  background: var(--white);
+  border: 1px solid var(--sage-light);
+  border-radius: 12px;
   padding: 20px;
-  box-shadow: 0 4px 8px rgba(5, 230, 24, 0.1);
-  
+  box-shadow: 0 4px 12px rgba(67, 94, 71, 0.08);
   transition: transform 0.3s, box-shadow 0.3s;
   text-align: center;
 }
 
 .skill:hover {
-background-color: #e70b8b;
+  background-color: var(--sage-tint);
   transform: translateY(-5px);
-  box-shadow: 0 6px 12px rgba(8, 143, 15, 0.2);
+  box-shadow: 0 8px 18px rgba(67, 94, 71, 0.15);
 }
 
 .skill i {
-    
   font-size: 30px;
-  color: #492291;
+  color: var(--sage-primary);
   margin-bottom: 10px;
   display: block;
-  text-align: center;
 }
 
-#skills h2 {
-    
-  text-align: center;
-    color: var(--primary-color);
-    font-size: 2.5em;
-    animation: pulse 2s infinite ease-in-out; /* Animasi pulse untuk judul */
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section h2 {
+    font-size: 1.8em;
+  }
 }

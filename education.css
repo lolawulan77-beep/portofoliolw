@@ -1,132 +1,75 @@
-/* === GLOBAL STYLE === */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
-}
+@import "theme.css";
 
 body {
-  background-color: #ffffff;
-  color: #333;
+  background-color: var(--white);
+  color: var(--text-dark);
   scroll-behavior: smooth;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
-
-:root {
-    --primary-color: #007bff; /* Biru utama */
-    --accent-color: #ffd700; /* Kuning untuk aksen */
-    --background-color: #f4f4f4; /* Abu-abu muda */
-}
-/* Header */
-header {
-    background: linear-gradient(135deg, var(--primary-color), #6c5ce7); /* Gradient biru ke ungu */
-    color: white;
-    padding: 40px 20px;
-    text-align: center;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2); /* Shadow untuk efek 3D */
-}
-
-.header-content h1 {
-    margin: 0;
-    font-size: 3em; /* Ukuran lebih besar */
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* Efek shadow teks */
-    transition: transform 0.4s ease, color 0.4s ease;
-}
-
-/* .header-content h1:hover {
-    transform: scale(1.1) rotate(-5deg); /* Zoom dan sedikit putar 
-    color: var(--accent-color);
-} */
-
-header nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 15px 0;
-    display: flex;
-    justify-content: center;
-}
-
-header nav ul li {
-    margin: 0 15px;
-}
-
-header nav ul li a {
-    color: white;
-    text-decoration: none;
-    font-size: 1.1em;
-    transition: all 0.3s ease;
-    position: relative; /* Untuk efek glow */
-}
-
-header nav ul li a:hover {
-    color: var(--accent-color);
-    text-shadow: 0 0 10px var(--accent-color); /* Efek glow */
-}
-
 
 /* === EDUCATION SECTION === */
 .education-section {
   text-align: center;
-  padding: 80px 10%;
-  background: #f8fafc;
+  padding: 70px 10%;
+  background: var(--sage-tint);
 }
 
 .section-title {
   font-size: 2.2em;
-  color: #1e40af;
+  color: var(--sage-dark);
   margin-bottom: 10px;
 }
 
 .section-desc {
-  color: #555;
+  color: var(--text-muted);
   font-size: 1em;
   max-width: 700px;
-  margin: 0 auto 50px;
+  margin: 0 auto 45px;
 }
 
 /* === EDUCATION CARDS === */
 .education-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 35px;
+  gap: 30px;
+  max-width: 1150px;
+  margin: 0 auto;
 }
 
 .education-card {
-  background: #ffffff;
+  background: var(--white);
+  border: 1px solid var(--sage-light);
   border-radius: 16px;
-  padding: 30px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  padding: 30px 28px 48px;
+  box-shadow: 0 8px 20px rgba(67, 94, 71, 0.08);
   transition: transform 0.4s ease, box-shadow 0.3s ease;
   position: relative;
 }
 
 .education-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+  box-shadow: 0 12px 26px rgba(67, 94, 71, 0.14);
 }
 
 .education-card .icon {
-  width: 90px;
-  height: 90px;
+  width: 85px;
+  height: 85px;
   object-fit: contain;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   transition: transform 0.4s ease;
 }
 
 .education-card:hover .icon {
-  transform: scale(1.1);
+  transform: scale(1.08);
 }
 
 .education-card h3 {
-  color: #1e3a8a;
-  font-size: 1.2em;
+  color: var(--sage-dark);
+  font-size: 1.18em;
   margin-bottom: 10px;
 }
 
 .education-card p {
-  color: #555;
+  color: var(--text-muted);
   font-size: 0.95em;
   line-height: 1.5em;
   margin-bottom: 20px;
@@ -134,11 +77,14 @@ header nav ul li a:hover {
 
 .education-card .year {
   position: absolute;
-  bottom: 15px;
-  right: 25px;
+  bottom: 16px;
+  right: 24px;
   font-weight: 600;
-  color: #1e40af;
-  font-size: 0.9em;
+  color: var(--sage-primary);
+  background: var(--sage-tint);
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.88em;
 }
 
 /* === ANIMASI SCROLL === */
@@ -151,30 +97,4 @@ header nav ul li a:hover {
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
-}
-/* --- Gaya Umum --- */
-
-
-
-/* Footer */
-footer {
-    background: linear-gradient(135deg, var(--primary-color), #6c5ce7);
-    color: white;
-    text-align: center;
-    padding: 30px;
-    margin-top: 50px;
-}
-
-footer .social-links a {
-    color: white;
-    margin: 0 15px;
-    text-decoration: none;
-    font-size: 1.2em;
-    transition: all 0.3s ease;
-}
-
-footer .social-links a:hover {
-    color: var(--accent-color);
-    transform: scale(1.2);
-    text-shadow: 0 0 10px var(--accent-color);
 }

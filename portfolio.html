@@ -3,125 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil Pribadi - Desainer Web</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <title>Portofolio - Lola Wulan Dari</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
 
-   <!-- Header -->
-    <header>
-        <div class="header-content">
-            <h1>Selamat Datang di Profil Saya</h1>
-            <nav>
-                <ul>
-                    <li><a href="port.html" class="box">Home</a></li>
-                     <li><a href="about.html" class="box">About</a></li>
-                    <li><a href="portfolio.html" class="box">Portfolio</a></li>
-                    <li><a href="experience.html" class="box">Exprience</a></li>
-                    <li><a href="education.html" class="box">Education</a></li>
-                    <li><a href="achievements.html" class="box">Achievements</a></li>
-                    <li><a href="contact.html" class="box">Contact</a></li>
-                
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <h1>Selamat Datang di Profil Saya</h1>
+      <nav>
+        <ul>
+          <li><a href="port.html" class="box">Home</a></li>
+          <li><a href="about.html" class="box">About</a></li>
+          <li><a href="portfolio.html" class="box active">Portfolio</a></li>
+          <li><a href="experience.html" class="box">Experience</a></li>
+          <li><a href="education.html" class="box">Education</a></li>
+          <li><a href="contact.html" class="box">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-
-  <!-- Portfolio / Layanan Section -->
+  <!-- Portfolio Section -->
   <section id="portfolio">
-    <h2>Portfolio & Layanan</h2>
+    <h2>Portfolio &amp; Proyek Pilihan</h2>
+    <p class="portfolio-subtitle">Kumpulan proyek analisis data, sistem informasi, desain UI/UX, dan desain grafis yang telah saya kerjakan.</p>
     <div class="portfolio-grid">
-      
-      <!-- Project 1 -->
+
+      <!-- Project 1: CALIBER 2026 -->
       <div class="portfolio-item fade-in">
-        <img src="https://friendsofthekoala.org/wp-content/uploads/What-is-a-koala.png" width="200" height="200" alt="Proyek 1">
-        <h3>Desain Website E-Commerce</h3>
-        <p>Layanan: Pembuatan toko online dengan integrasi pembayaran. 
-          <em>"Desain yang luar biasa!" - Klien</em>
-        </p>
-        <a href="project1.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
+        <div class="portfolio-thumb">
+          <img src="images/project-caliber.svg" alt="CALIBER 2026: Chandra Asri Cilegon Manufacturing Intelligence &amp; AI RCA">
+        </div>
+        <span class="project-badge">Manufacturing Intelligence &amp; AI RCA</span>
+        <h3>CALIBER 2026: Chandra Asri Cilegon Manufacturing Intelligence &amp; AI RCA</h3>
+        <p>Dashboard Manufacturing Intelligence dwibahasa (Indonesia &amp; Inggris), AI Root Cause Analysis (4P &amp; 4M+1E), Bad-Actor Diagnostics, dan Action Hub untuk PT Chandra Asri Pacific Tbk Cilegon Petrochemical Complex.</p>
+        <div class="project-actions">
+          <a href="project1.html"><button><i class="fas fa-eye"></i> Detail Proyek</button></a>
+          <a href="https://caliber-team-plantora.vercel.app/" target="_blank" rel="noopener noreferrer"><button class="btn-outline"><i class="fas fa-external-link-alt"></i> Buka Web App</button></a>
+        </div>
       </div>
 
-      <!-- Project 2 -->
+      <!-- Project 2: Sistem Informasi Akademik Universitas Al-Khairiyah -->
       <div class="portfolio-item fade-in">
-        <img src="landing-pag.webp" width="200" height="200" alt="Proyek 2">
-        <h3>Landing Page Produk</h3>
-        <p>Layanan: Halaman arahan untuk promosi produk/jasa. 
-          <em>"Hasil memukau dan profesional."</em>
-        </p>
-        <a href="project2.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
+        <div class="portfolio-thumb">
+          <img src="images/project-siakad.jpg" alt="Sistem Informasi Akademik Universitas Al-Khairiyah">
+        </div>
+        <span class="project-badge">Sistem Informasi Web</span>
+        <h3>Sistem Informasi Akademik (SIAKAD) Universitas Al-Khairiyah</h3>
+        <p>Portal Sistem Informasi Akademik Universitas Al-Khairiyah dengan daftar modul terpadu seperti SIM Akademik dan SIM Kampus Berdampak untuk pengelolaan data dan layanan akademik kampus.</p>
+        <div class="project-actions">
+          <a href="project2.html"><button><i class="fas fa-eye"></i> Detail Proyek</button></a>
+        </div>
       </div>
 
-      <!-- Project 3 -->
+      <!-- Project 3: Dashboard Pemantauan COVID-19 Indonesia -->
       <div class="portfolio-item fade-in">
-        <img src="https://www.wwf.org.uk/sites/default/files/styles/max_650x650/public/2022-05/_WW236934.jpg?itok=JlG-1l9V" alt="Proyek 3">
-        <h3>Desain UI/UX</h3>
-        <p>Layanan: Pengoptimalan antarmuka pengguna untuk aplikasi web. 
-          <em>"User-friendly dan inovatif!"</em>
-        </p>
-        <a href="project3.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
+        <div class="portfolio-thumb">
+          <img src="images/project-covid.jpg" alt="Dashboard Pemantauan COVID-19 Indonesia">
+        </div>
+        <span class="project-badge">Data Visualization · Power BI</span>
+        <h3>Dashboard Pemantauan COVID-19 Indonesia</h3>
+        <p>Dashboard analitik interaktif berbasis Power BI menampilkan KPI Total Kasus (56K), Kematian (3K), Sembuh (25K), Kasus Aktif (29K), tren harian, peta sebaran provinsi, proporsi sembuh per bulan, top 10 provinsi, dan rincian data.</p>
+        <div class="project-actions">
+          <a href="project3.html"><button><i class="fas fa-eye"></i> Detail Proyek</button></a>
+        </div>
       </div>
 
-      <!-- Project 4 -->
+      <!-- Project 4: Desain UI/UX Aplikasi Material POS -->
       <div class="portfolio-item fade-in">
-        <img src="https://i.natgeofe.com/n/d9a5827b-49b9-4457-bb83-509ccbc1cbc4/105_TerribleParents_Underdogs_23.jpg" alt="Proyek 4">
-        <h3>Aplikasi Dashboard IoT</h3>
-        <p>Layanan: Sistem monitoring real-time berbasis ESP8266 & Firebase. 
-          <em>"Efisien dan tampilannya modern."</em>
-        </p>
-        <a href="project4.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
+        <div class="portfolio-thumb">
+          <img src="images/project-kasir-ui.jpg" alt="Desain UI/UX Aplikasi Material POS (Katalog, Keranjang, Pembayaran)">
+        </div>
+        <span class="project-badge">UI/UX Design · Mobile POS</span>
+        <h3>Desain UI/UX Aplikasi Material POS (Mobile)</h3>
+        <p>Perancangan antarmuka modern aplikasi Point of Sale toko bangunan (<em>material.</em>) meliputi layar Katalog (filter kategori &amp; stok SKU), Keranjang (detail pesanan &amp; ongkos kirim), dan Pembayaran (Tunai, QRIS, Kartu Debit).</p>
+        <div class="project-actions">
+          <a href="project4.html"><button><i class="fas fa-eye"></i> Detail Proyek</button></a>
+        </div>
       </div>
 
-      <!-- Project 5 -->
+      <!-- Project 5: Desain Sampul Senja Untuk Lilie -->
       <div class="portfolio-item fade-in">
-        <img src="https://c.files.bbci.co.uk/C3A1/production/_123218005_gettyimages-a0034-000002.jpg" alt="Proyek 5">
-        <h3>Website Portofolio Pribadi</h3>
-        <p>Layanan: Desain personal branding website responsif. 
-          <em>"Elegan dan menarik!"</em>
-        </p>
-        <a href="project5.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
-      </div>
-
-      <!-- Project 6 -->
-      <div class="portfolio-item fade-in">
-        <img src="https://assets-a1.kompasiana.com/items/album/2020/11/29/koala-5fc2edc38ede486340298053.jpg?t=o&v=1200" alt="Proyek 6">
-        <h3>Desain Dashboard Admin</h3>
-        <p>Layanan: Desain panel kontrol data dengan visualisasi modern. 
-          <em>"Sangat membantu analisis data tim kami."</em>
-        </p>
-        <a href="project6.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
-      </div>
-
-      <!-- Project 7 -->
-      <div class="portfolio-item fade-in">
-        <img src="https://asset-2.tribunnews.com/kaltim/foto/bank/images/koalanet-ilustrasi-koala.jpg" alt="Proyek 7">
-        <h3>Sistem Informasi Akademik (SIAKAD)</h3>
-        <p>Layanan: Desain sistem manajemen kampus digital. 
-          <em>"Meningkatkan efisiensi administrasi kampus."</em>
-        </p>
-        <a href="project7.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
-      </div>
-
-      <!-- Project 8 -->
-      <div class="portfolio-item fade-in">
-        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/a6/c1/a9/get-up-close-with-one.jpg?w=900&h=500&s=1" width="200" height="200" alt="Proyek 8">
-        <h3>Website Company Profile</h3>
-        <p>Layanan: Pembuatan website profil perusahaan profesional. 
-          <em>"Meningkatkan citra bisnis kami!"</em>
-        </p>
-        <a href="project8.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
-      </div>
-
-      <!-- Project 9 -->
-      <div class="portfolio-item fade-in">
-        <img src="https://beritalingkungan.com/wp-content/uploads/2025/06/koala-2-1.jpg" width="200" height="200" 9">
-        <h3>Desain Aplikasi Mobile</h3>
-        <p>Layanan: Pembuatan desain UI mobile untuk aplikasi Android. 
-          <em>"Desain sangat intuitif dan modern!"</em>
-        </p>
-        <a href="project9.html"><button>Kunjungi <i class="fas fa-eye"></i></button></a>
+        <div class="portfolio-thumb">
+          <img src="images/project-senja.jpg" alt="Desain Sampul &amp; Poster Senja Untuk Lilie">
+        </div>
+        <span class="project-badge">Graphic Design · Typography</span>
+        <h3>Desain Sampul &amp; Poster "Senja Untuk Lilie"</h3>
+        <p>Karya desain grafis dan tipografi editorial bertema senja tepi laut dengan komposisi atmosfer hangat serta tata letak judul dan kutipan untuk publikasi kreatif (_LOLAAW).</p>
+        <div class="project-actions">
+          <a href="project5.html"><button><i class="fas fa-eye"></i> Detail Proyek</button></a>
+        </div>
       </div>
 
     </div>
@@ -136,28 +110,20 @@
           entry.target.classList.add('visible');
         }
       });
-    }, { threshold: 0.2 });
+    }, { threshold: 0.12 });
 
     fadeEls.forEach(el => observer.observe(el));
   </script>
 
-
-
-
-     <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 Profil Pribadi. Hak cipta dilindungi.</p>
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/hermawan-wawan-763236251?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
-            <a href="https://www.instagram.com/wanwinwun_02/?igsh=MWxwbHluOHJwMWMxdw%3D%3D#"><i class="fab fa-instagram"></i> Instagram</a>
-        </div>
-    </footer>
-
-</body>
-</html>
-</body>
-</html>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Lola Wulan Dari. Hak cipta dilindungi.</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/lolawla" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/lolawulan77-beep" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/_lolaaw?igsh=MWFweTMzdGd4ZTZlYg==" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+    </div>
+  </footer>
 
 </body>
 </html>

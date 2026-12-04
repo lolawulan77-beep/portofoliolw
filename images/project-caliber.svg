@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E5842"/>
+      <stop offset="100%" stop-color="#69896D"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F7F3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#bgGrad)"/>
+  <circle cx="720" cy="60" r="95" fill="#FFFFFF" opacity="0.07"/>
+  <circle cx="80" cy="440" r="110" fill="#FFFFFF" opacity="0.06"/>
+
+  <!-- Top App Bar -->
+  <rect x="36" y="30" width="728" height="440" rx="16" fill="url(#cardGrad)" opacity="0.98"/>
+  <rect x="36" y="30" width="728" height="62" rx="16" fill="#435E47"/>
+  <rect x="36" y="76" width="728" height="16" fill="#435E47"/>
+  <circle cx="68" cy="61" r="14" fill="#E4EDE5"/>
+  <path d="M62 61 l4 4 l8 -9" stroke="#435E47" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="94" y="57" font-family="Poppins, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">CALIBER 2026 · PLANTORA</text>
+  <text x="94" y="75" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#DCE7DD">Chandra Asri Cilegon · Manufacturing Intelligence &amp; AI RCA</text>
+  <rect x="635" y="47" width="110" height="28" rx="14" fill="#84A387"/>
+  <text x="690" y="65" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">ID / EN Bilingual</text>
+
+  <!-- KPI Cards -->
+  <rect x="60" y="112" width="160" height="74" rx="12" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="1.5"/>
+  <text x="76" y="135" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#566859">Plant Reliability</text>
+  <text x="76" y="166" font-family="Poppins, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#435E47">98.4%</text>
+
+  <rect x="234" y="112" width="160" height="74" rx="12" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="1.5"/>
+  <text x="250" y="135" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#566859">AI RCA Framework</text>
+  <text x="250" y="166" font-family="Poppins, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#5E7E63">4P &amp; 4M+1E</text>
+
+  <rect x="408" y="112" width="160" height="74" rx="12" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="1.5"/>
+  <text x="424" y="135" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#566859">Bad-Actor Units</text>
+  <text x="424" y="166" font-family="Poppins, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#435E47">12 Monitored</text>
+
+  <rect x="582" y="112" width="158" height="74" rx="12" fill="#E9F0EA" stroke="#84A387" stroke-width="1.5"/>
+  <text x="598" y="135" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#435E47">Action Hub</text>
+  <text x="598" y="166" font-family="Poppins, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#3E5842">Active CAPA</text>
+
+  <!-- Left Chart Card -->
+  <rect x="60" y="204" width="420" height="240" rx="14" fill="#FFFFFF" stroke="#DCE7DD" stroke-width="1.5"/>
+  <text x="80" y="232" font-family="Poppins, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#223024">Bad-Actor Diagnostics &amp; Downtime Trend</text>
+  <line x1="80" y1="395" x2="455" y2="395" stroke="#DCE7DD" stroke-width="1.5"/>
+  <line x1="80" y1="345" x2="455" y2="345" stroke="#EEF3EE" stroke-width="1"/>
+  <line x1="80" y1="295" x2="455" y2="295" stroke="#EEF3EE" stroke-width="1"/>
+  <!-- Bars -->
+  <rect x="102" y="305" width="36" height="90" rx="6" fill="#5E7E63"/>
+  <rect x="160" y="275" width="36" height="120" rx="6" fill="#435E47"/>
+  <rect x="218" y="330" width="36" height="65" rx="6" fill="#84A387"/>
+  <rect x="276" y="260" width="36" height="135" rx="6" fill="#435E47"/>
+  <rect x="334" y="315" width="36" height="80" rx="6" fill="#5E7E63"/>
+  <rect x="392" y="348" width="36" height="47" rx="6" fill="#9BB69E"/>
+  <!-- Trend Line -->
+  <polyline points="120,295 178,268 236,310 294,250 352,298 410,332" fill="none" stroke="#223024" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="295" r="4" fill="#435E47"/>
+  <circle cx="178" cy="268" r="4" fill="#435E47"/>
+  <circle cx="236" cy="310" r="4" fill="#435E47"/>
+  <circle cx="294" cy="250" r="4" fill="#435E47"/>
+  <circle cx="352" cy="298" r="4" fill="#435E47"/>
+  <circle cx="410" cy="332" r="4" fill="#435E47"/>
+  <text x="80" y="425" font-family="Poppins, Segoe UI, sans-serif" font-size="11" fill="#566859">PT Chandra Asri Pacific Tbk · Cilegon Petrochemical Complex</text>
+
+  <!-- Right AI RCA Card -->
+  <rect x="498" y="204" width="242" height="240" rx="14" fill="#F4F7F4" stroke="#84A387" stroke-width="1.5"/>
+  <text x="518" y="232" font-family="Poppins, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#435E47">AI Root Cause Analysis</text>
+  <rect x="518" y="250" width="202" height="42" rx="8" fill="#FFFFFF" stroke="#DCE7DD"/>
+  <text x="530" y="268" font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#435E47">4P Analysis</text>
+  <text x="530" y="283" font-family="Poppins, Segoe UI, sans-serif" font-size="10" fill="#566859">People · Process · Plant · Parts</text>
+
+  <rect x="518" y="304" width="202" height="42" rx="8" fill="#FFFFFF" stroke="#DCE7DD"/>
+  <text x="530" y="322" font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#435E47">4M + 1E Fishbone</text>
+  <text x="530" y="337" font-family="Poppins, Segoe UI, sans-serif" font-size="10" fill="#566859">Man · Machine · Method · Material</text>
+
+  <rect x="518" y="358" width="202" height="68" rx="10" fill="#435E47"/>
+  <text x="532" y="382" font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Live Web App</text>
+  <text x="532" y="400" font-family="Poppins, Segoe UI, sans-serif" font-size="10" fill="#DCE7DD">caliber-team-plantora.vercel.app</text>
+</svg>
