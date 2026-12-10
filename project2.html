@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyek 2: Sistem Informasi Akademik Universitas Al-Khairiyah</title>
+  <title>Proyek 2: Mendekteksi Sensor (IoT Monitoring)</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="project2.css">
 </head>
@@ -11,7 +11,7 @@
   <!-- Header -->
   <header>
     <div class="header-content">
-      <h1>Sistem Informasi Akademik (SIAKAD)</h1>
+      <h1>Mendekteksi Sensor (IoT Monitoring)</h1>
       <nav>
         <ul>
           <li><a href="portfolio.html"><i class="fas fa-arrow-left"></i> Portfolio</a></li>
@@ -27,9 +27,14 @@
   <section id="about-project">
     <h2>Tentang Proyek Ini</h2>
     <p>
-      Proyek ini menampilkan antarmuka portal <strong>Sistem Informasi Akademik Universitas Al-Khairiyah</strong> yang mengintegrasikan berbagai modul layanan kampus dalam satu dashboard akses cepat yang bersih dan mudah digunakan oleh civitas akademika.
+      <strong>Mendekteksi Sensor</strong> adalah aplikasi web IoT mobile-first untuk memantau sensor kelembapan tanah (<em>Soil Moisture</em>) dan mengendalikan relay/pompa air secara real-time melalui Firebase Realtime Database. Aplikasi ini terintegrasi dengan kode mikrokontroler Arduino/ESP8266/ESP32 serta dilengkapi <strong>Mode Demo</strong> agar tampilan dan grafik riwayat dapat langsung dicoba tanpa perangkat keras.
     </p>
-    <img src="images/project-siakad.jpg" alt="Portal Sistem Informasi Akademik Universitas Al-Khairiyah" class="project-image">
+    <img src="images/project-mendekteksi-sensor.svg" alt="Tampilan Aplikasi Mendekteksi Sensor" class="project-image">
+    <p style="margin-top: 16px;">
+      <a href="mendekteksi-sensor/index.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:#0284c7;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;">
+        <i class="fas fa-external-link-alt"></i> Buka Aplikasi Web (Live Demo)
+      </a>
+    </p>
   </section>
 
   <!-- Detail Proyek Section -->
@@ -37,9 +42,9 @@
     <h2>Detail Proyek</h2>
     <div class="project-details">
       <ul>
-        <li><strong>Institusi:</strong> Universitas Al-Khairiyah.</li>
-        <li><strong>Modul Tersedia:</strong> SIM Akademik dan SIM Kampus Berdampak.</li>
-        <li><strong>Fitur Navigasi:</strong> Akses Halaman Profil, Keluar, dan pemilihan modul terpusat dalam tampilan portal modern.</li>
+        <li><strong>Teknologi Digunakan:</strong> HTML5, CSS3, JavaScript, Firebase Realtime Database, serta Arduino / ESP8266 / ESP32 (<code>.ino</code>).</li>
+        <li><strong>Fitur Utama:</strong> Gauge kelembapan tanah real-time, pembacaan nilai raw ADC, kontrol relay/pompa mode otomatis &amp; manual, pengaturan ambang batas kering, grafik riwayat, dan Mode Demo simulasi.</li>
+        <li><strong>Struktur Project:</strong> Antarmuka web (<code>index.html</code>, <code>style.css</code>, <code>app.js</code>, <code>config.js</code>) serta kode mikrokontroler di folder <code>arduino/</code>.</li>
       </ul>
     </div>
   </section>

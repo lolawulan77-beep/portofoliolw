@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0284c7" />
+  <title>Mendekteksi Sensor - Monitoring IoT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top App Bar -->
+    <header class="app-header">
+      <div class="header-left">
+        <div class="app-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 id="appTitle">Mendekteksi Sensor</h1>
+          <p class="subtitle">Monitoring Kelembapan Tanah IoT</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span id="connectionBadge" class="badge badge-demo">Mode Demo</span>
+        <button id="openSettingsBtn" class="icon-btn" title="Pengaturan Firebase" aria-label="Pengaturan Firebase">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Banner info saat belum terhubung ke Firebase asli -->
+    <div id="demoBanner" class="demo-banner">
+      <div>
+        <strong>Mode Simulasi Aktif.</strong> Masukkan URL Firebase Realtime Database Anda di menu Pengaturan agar data asli dari Arduino terbaca.
+      </div>
+      <button id="bannerSetupBtn" class="btn-small">Hubungkan</button>
+    </div>
+
+    <main class="main-content">
+      <!-- Kartu Utama: Gauge Kelembapan Tanah -->
+      <section class="card sensor-card">
+        <div class="card-header">
+          <h2>Kelembapan Tanah</h2>
+          <span id="soilStatusPill" class="status-pill status-lembap">Lembap</span>
+        </div>
+
+        <div class="gauge-wrapper">
+          <svg class="gauge-svg" viewBox="0 0 160 160">
+            <circle class="gauge-track" cx="80" cy="80" r="64"></circle>
+            <circle id="gaugeProgress" class="gauge-progress" cx="80" cy="80" r="64"></circle>
+          </svg>
+          <div class="gauge-center">
+            <div class="gauge-value">
+              <span id="moistureValue">--</span><span class="unit">%</span>
+            </div>
+            <div class="gauge-label">Soil Moisture</div>
+          </div>
+        </div>
+
+        <div class="sensor-meta-grid">
+          <div class="meta-box">
+            <span class="meta-title">Nilai Raw ADC</span>
+            <strong id="rawValue">--</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-title">Batas Kering</span>
+            <strong id="thresholdReadout">40%</strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-title">Update Terakhir</span>
+            <strong id="lastUpdated">--:--:--</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kartu Grafik Riwayat Realtime -->
+      <section class="card chart-card">
+        <div class="card-header">
+          <h2>Grafik Pembacaan Terakhir</h2>
+          <span class="chart-sub">20 data terbaru</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="historyChart" height="150"></canvas>
+        </div>
+      </section>
+
+      <!-- Kartu Log Aktivitas -->
+      <section class="card log-card">
+        <div class="card-header">
+          <h2>Log Pembacaan Sensor</h2>
+          <button id="clearLogBtn" class="text-btn" type="button">Bersihkan</button>
+        </div>
+        <ul id="activityLog" class="log-list"></ul>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Mendekteksi Sensor &bull; Terhubung ke Firebase RTDB</span>
+    </footer>
+  </div>
+
+  <!-- Modal Pengaturan Firebase -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Pengaturan Firebase</h3>
+        <button id="closeSettingsBtn" class="icon-btn" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="settingsForm" class="modal-body">
+        <label class="field">
+          <span>Database URL <small>(wajib untuk live)</small></span>
+          <input type="url" id="cfgDatabaseURL" placeholder="https://project-id-default-rtdb.asia-southeast1.firebasedatabase.app" />
+        </label>
+        <label class="field">
+          <span>API Key <small>(opsional jika rules public, wajib jika auth)</small></span>
+          <input type="text" id="cfgApiKey" placeholder="AIzaSy..." />
+        </label>
+        <label class="field">
+          <span>Project ID</span>
+          <input type="text" id="cfgProjectId" placeholder="project-id" />
+        </label>
+        <label class="field">
+          <span>Root Path Database</span>
+          <input type="text" id="cfgRootPath" placeholder="mendekteksi_sensor" value="mendekteksi_sensor" />
+        </label>
+
+        <div class="modal-actions">
+          <button type="button" id="useDemoBtn" class="btn-secondary">Gunakan Mode Demo</button>
+          <button type="submit" class="btn-primary">Simpan &amp; Hubungkan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase Compat SDK (mendukung file:// maupun hosting web statis) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
